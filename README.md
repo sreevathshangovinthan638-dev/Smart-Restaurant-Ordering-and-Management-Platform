@@ -1,5 +1,7 @@
 # Sri Annapuri · Smart Restaurant
 
+[Live demo](https://sv638-restaurant.vercel.app) · [GitHub](https://github.com/sreevathshangovinthan638-dev/Smart-Restaurant-Ordering-and-Management-Platform) · Verified on 25 December 2026 at 390 px. Use fictional data only. Allow time for a cold start. [Verification](PROJECT_STATUS.md)
+
 Order from a searchable menu, reserve a table and manage service from a staff account.
 
 ![Verified local screen](app/preview.png)

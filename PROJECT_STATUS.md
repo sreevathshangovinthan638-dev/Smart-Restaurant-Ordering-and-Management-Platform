@@ -1,6 +1,8 @@
-# Sri Annapuri · Smart Restaurant · local validation
+# Sri Annapuri · Smart Restaurant · verification
 
-**In progress.** [GitHub](https://github.com/sreevathshangovinthan638-dev/Smart-Restaurant-Ordering-and-Management-Platform) · Local execution only · Hosted deployment pending.
+[Live demo](https://sv638-restaurant.vercel.app) · [GitHub](https://github.com/sreevathshangovinthan638-dev/Smart-Restaurant-Ordering-and-Management-Platform) · Verified on 25 December 2026 at 390 px. Use fictional data only. Allow time for a cold start.
+
+Menu search and filter, order, PDF bill and table booking. JWT login, anonymous rejection and CORS passed. [Hosting guide](DEPLOYMENT.md)
 
 Reused the Sri Annapuri Django data models in the existing restaurant repository. The original files on D remain untouched.
 
@@ -22,6 +24,3 @@ Built a JWT-protected restaurant application with transactional ordering, PDF re
 
 Staff can rename categories across dishes and review customer activity and best sellers. Run python manage.py reconcile with STRIPE_TEST_KEY set to check pending test sessions and release stock for confirmed expired checkouts. Schedule this separately if needed. Repeated reconciliation was tested with mocked Stripe responses. Edge tested search, filtering, QR rendering, checkout and PDF download.
 
-## Deployment preparation
-
-[Hosting guide](DEPLOYMENT.md) · Local 390 px browser workflow passed. Cloud verification is tracked separately.
