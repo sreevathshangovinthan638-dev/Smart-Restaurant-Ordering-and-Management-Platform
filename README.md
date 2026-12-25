@@ -56,3 +56,7 @@ Cash works without keys. For sandbox checkout set STRIPE_TEST_KEY in the server 
 
 
 See [project status](PROJECT_STATUS.md) for verification boundaries and remaining work.
+
+## Follow-up verification
+
+Staff can rename categories across dishes and review customer activity and best sellers. Run python manage.py reconcile with STRIPE_TEST_KEY set to check pending test sessions and release stock for confirmed expired checkouts. Schedule this separately if needed. Repeated reconciliation was tested with mocked Stripe responses. Edge tested search, filtering, QR rendering, checkout and PDF download.
