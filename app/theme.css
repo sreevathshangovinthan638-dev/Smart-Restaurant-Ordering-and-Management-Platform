@@ -190,3 +190,7 @@ article{border-top:4px solid #b8643b}
 @media(max-width:760px){.feature img{transition:none;margin-top:0;max-height:114px}.feature h2{line-height:1.06}}
 .banner.row:after{display:none}
 .banner.row svg{border-radius:8px;flex-shrink:0}
+
+header strong{max-width:100%;text-wrap:balance;font-size:clamp(18px,2.2vw,28px);line-height:1.15}
+header strong:before{flex:none}
+@media(max-width:760px){header strong{width:100%}header strong:before{width:34px;height:34px}}

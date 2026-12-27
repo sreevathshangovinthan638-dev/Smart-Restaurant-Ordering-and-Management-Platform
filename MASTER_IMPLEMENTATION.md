@@ -1,4 +1,4 @@
-# Sri Annapuri · Smart Restaurant · master implementation guide
+# Smart Restaurant Ordering and Management Platform · master implementation guide
 
 [Overview](README.md) · [Architecture](#architecture) · [Setup](#local-setup) · [Checks](#checks) · [Release](#release) · [Source map](#source-map)
 

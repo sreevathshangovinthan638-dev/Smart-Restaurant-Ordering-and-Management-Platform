@@ -1,4 +1,4 @@
-# Sri Annapuri · Smart Restaurant hosting
+# Smart Restaurant Ordering and Management Platform hosting
 
 [GitHub Pages](https://sreevathshangovinthan638-dev.github.io/Smart-Restaurant-Ordering-and-Management-Platform/) · React frontend with a Render API. Pages publishes on pushes to main.
 

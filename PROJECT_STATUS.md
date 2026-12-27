@@ -1,10 +1,10 @@
-# Sri Annapuri · Smart Restaurant · verification
+# Smart Restaurant Ordering and Management Platform · verification
 
 [Live demo](https://sv638-restaurant.vercel.app) · [GitHub](https://github.com/sreevathshangovinthan638-dev/Smart-Restaurant-Ordering-and-Management-Platform) · Verified on 25 December 2026 at 390 px. Use fictional data only. Allow time for a cold start.
 
 Menu search and filter, order, PDF bill and table booking. JWT login, anonymous rejection and CORS passed. [Hosting guide](DEPLOYMENT.md)
 
-Reused the Sri Annapuri Django data models in the existing restaurant repository. The original files on D remain untouched.
+Reused the Smart Restaurant Ordering and Management Platform Django data models in the existing restaurant repository. The original files on D remain untouched.
 
 ## Evidence
 

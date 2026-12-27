@@ -1,4 +1,4 @@
-const title = "Sri Annapuri",
+const title = "Smart Restaurant Ordering and Management Platform",
   roles = ["customer"],
   campus = false;
 import React, { useState as state, useEffect } from "react";
